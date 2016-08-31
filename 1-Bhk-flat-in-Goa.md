@@ -1,0 +1,1 @@
+Searching [1 Bhk flat in Goa](http://goanparadise.com/flats-apartment-for-sale/)? Goan Paradise have good furnished AC flats for rent and sale in Goa. We offer you best deals according to your budget. Visit us for more information!!
